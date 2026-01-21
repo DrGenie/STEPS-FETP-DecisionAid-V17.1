@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>STEPS Technical Appendix and User Guide</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: #003366;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      padding: 2.5rem 2rem 3rem;
+    }
+    h1, h2, h3 {
+      font-weight: 600;
+      color: #002244;
+    }
+    h1 {
+      font-size: 1.9rem;
+      margin-top: 0;
+      margin-bottom: 1.5rem;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin-top: 1.8rem;
+      border-bottom: 2px solid #0072bc;
+      padding-bottom: 0.3rem;
+    }
+    h3 {
+      font-size: 1.15rem;
+      margin-top: 1.4rem;
+    }
+    p {
+      margin: 0.5rem 0 0.75rem;
+    }
+    .note {
+      border-left: 4px solid #0072bc;
+      background: #e6f0fa;
+      padding: 0.75rem 1rem;
+      margin: 1rem 0;
+      font-size: 0.95rem;
+    }
+    .example {
+      border-left: 4px solid #00a0b0;
+      background: #f0fbfd;
+      padding: 0.75rem 1rem;
+      margin: 1rem 0;
+      font-size: 0.95rem;
+    }
+    .step-list {
+      counter-reset: step;
+      margin: 0.5rem 0 1rem;
+      padding-left: 1.2rem;
+    }
+    .step-list > li {
+      list-style: none;
+      margin: 0.25rem 0 0.5rem;
+    }
+    .step-list > li::before {
+      counter-increment: step;
+      content: counter(step) ". ";
+      font-weight: 600;
+      color: #00558c;
+    }
+    strong {
+      font-weight: 600;
+    }
+    ul {
+      margin: 0.25rem 0 0.75rem 1.2rem;
+    }
+    li {
+      margin: 0.25rem 0;
+    }
+    code {
+      font-family: "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.9rem;
+      background: #eef3f8;
+      padding: 0.1rem 0.25rem;
+      border-radius: 3px;
+    }
+    a {
+      color: #00558c;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Using the STEPS FETP Decision Aid</h1>
+    <p>
+      This guide explains, in plain language, how to use the STEPS tool to
+      plan and appraise India’s Field Epidemiology Training Programme (FETP).
+      It is written for programme managers, NCDC staff, and partners who do
+      not work with economic models every day.
+    </p>
+
+    <div class="note">
+      <strong>Key idea.</strong> STEPS compares a <em>baseline</em> business-as-usual
+      configuration with one or more <em>scale-up options</em>. It shows how many
+      extra graduates you can expect, how much it might cost, and the likely
+      benefits in terms of outbreak detection and response.
+    </div>
+
+    <h2>1. Start with baseline (business as usual)</h2>
+    <p>
+      Go to the <strong>Planner</strong> tab. The left-hand side shows
+      <strong>Baseline (business as usual)</strong>. Here you enter what you
+      think will happen if India continues roughly on the current path.
+    </p>
+
+    <h3>1.1 Baseline fields by tier</h3>
+    <p>
+      For each tier (Frontline, Intermediate, Advanced) you can set:
+    </p>
+    <ul>
+      <li>Number of <strong>cohorts</strong> and <strong>trainees per cohort</strong> per year.</li>
+      <li>Average <strong>cost per trainee per month</strong>.</li>
+      <li>Expected <strong>completion rate</strong> (percentage of trainees who graduate).</li>
+      <li><strong>Career incentive</strong> (certificate, university qualification, or career pathway).</li>
+      <li><strong>Mentorship intensity</strong> (low, medium, or high).</li>
+      <li><strong>Mode of delivery</strong> (blended, fully in-person, or fully online).</li>
+      <li><strong>Expected response time for events</strong> (detect and respond within 30, 15, or 7 days).</li>
+    </ul>
+
+    <div class="example">
+      <strong>Worked example – baseline Frontline.</strong>
+      Suppose India currently plans <strong>4 Frontline cohorts per year</strong>,
+      with <strong>35 trainees per cohort</strong>, at a cost of
+      <strong>INR 250,000</strong> per trainee per month, and around
+      <strong>80%</strong> expected to complete. You choose a
+      <strong>certificate</strong> as the main career incentive, set
+      <strong>medium mentorship</strong>, choose a <strong>blended</strong>
+      delivery model, and select <strong>detect and respond within 30 days</strong>.
+    </div>
+
+    <h3>1.2 Baseline endorsement</h3>
+    <p>
+      Once baseline values are entered, STEPS uses the preference model to
+      calculate a <strong>baseline endorsement rate</strong> for each tier.
+      This is the percentage of stakeholders who would choose the programme
+      instead of the status quo, given the stated costs and attributes.
+    </p>
+
+    <h2>2. Configure scale-up options</h2>
+    <p>
+      On the <strong>Configure</strong> tab, you design FETP programme options
+      for one tier at a time (Frontline, Intermediate, Advanced).
+    </p>
+
+    <ol class="step-list">
+      <li>Choose a <strong>Programme tier</strong>.</li>
+      <li>Set <strong>career incentive</strong>, <strong>mentorship intensity</strong>, <strong>mode of delivery</strong>, and <strong>expected response time</strong>.</li>
+      <li>Choose the <strong>cost per trainee per month</strong> using the slider.</li>
+      <li>Set the <strong>number of trainees per cohort</strong> and <strong>number of cohorts</strong> over the planning horizon.</li>
+      <li>Check the <strong>Current configuration at a glance</strong> panel to see endorsement, benefit–cost ratio, and a headline assessment.</li>
+    </ol>
+
+    <h2>3. National simulation and incremental appraisal</h2>
+    <p>
+      The <strong>National simulation</strong> tab scales cohort-level
+      results up to the national level and compares your portfolio of
+      scenarios against the baseline configuration. It reports graduates
+      by tier, combined Intermediate + Advanced graduates, costs, benefits,
+      and benefit–cost ratios.
+    </p>
+
+    <h2>4. Saved scenarios, pathways, and downloads</h2>
+    <p>
+      Use the <strong>Saved scenarios</strong> tab to store promising options
+      and mark Top-5 scenarios. You can export Excel, PDF, and Word summaries
+      and generate pathways A, B, and C that combine different tier mixes.
+    </p>
+
+    <h2>5. Copilot prompts</h2>
+    <p>
+      The <strong>Copilot</strong> tab prepares prompts that describe
+      implementation phases, the trajectory to 2030, and the operational
+      steps needed to reach the target number of FETP graduates. These
+      prompts request a <strong>3–5 page policy brief</strong> that is
+      consistent with STEPS results.
+    </p>
+  </main>
+</body>
+</html>
